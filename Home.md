@@ -18,9 +18,9 @@ This project demonstrates a number of important and hard to find programming tec
 
 Files included in this project are:  
 
-**wiki_stats.py** - The main script to submit to spark. Calls the methods in operations.py. Saves ranking csv's into s3 for hourly, daily, monthly, and yearly timeframes.  
-**operations.py** - Contains most of the logic.  
-**plotter.py** - Plots the csv files created by wiki_stats.py. See the plots wiki page.
+**[wiki_stats.py](https://github.com/ari99/wiki_stats/blob/master/wiki_stats.py)** - The main script to submit to spark. Calls the methods in operations.py. Saves ranking csv's into s3 for hourly, daily, monthly, and yearly timeframes.  
+**[operations.py](https://github.com/ari99/wiki_stats/blob/master/operations.py)** - Contains most of the logic.  
+**[plotter.py](https://github.com/ari99/wiki_stats/blob/master/plotter.py)** - Plots the csv files created by wiki_stats.py. See the plots wiki page.
 
 
 
