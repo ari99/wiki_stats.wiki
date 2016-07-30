@@ -11,3 +11,16 @@ This project demonstrates a number of important and hard to find programming tec
 * Parsing the file name of the input and creating columns of data from the file names using Spark's input_file_name method.
 * Using Spark Window and dense_rank modules to rank ordered data within categories. The categories are time frames in this case.
 * Tokenizing, porting, and removing stop words from a Spark DataFrame column.
+
+
+
+***
+
+Files included in this project are:  
+
+**wiki_stats.py** - The main script to submit to spark. Calls the methods in operations.py. Saves ranking csv's into s3 for hourly, daily, monthly, and yearly timeframes.  
+**operations.py** - Contains most of the logic.  
+**plotter.py** - Plots the csv files created by wiki_stats.py. See the plots wiki page.
+
+
+
